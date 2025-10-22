@@ -5,3 +5,10 @@
 <h1 align="center">Scripts</h1>
 
 ### Scripts Monorepo.
+
+## Directory Structure
+```
+┳ scripts (Repo)
+┗┳ proxmox/  | Proxmox scripts
+ ┗━ ecoprox/ | Script to change power management profile
+```
