@@ -1,0 +1,1 @@
+# Nut-Config - Simple script to add nut-client to Proxmox
